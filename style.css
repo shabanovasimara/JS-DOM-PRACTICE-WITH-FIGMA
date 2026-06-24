@@ -1,0 +1,16 @@
+body {
+    margin: 0;
+}
+.header {
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 54px;
+}
+nav {
+    display: flex;
+    gap: 75px;
+}
+.icons {
+    display: flex;
+    gap: 45px;
+}
