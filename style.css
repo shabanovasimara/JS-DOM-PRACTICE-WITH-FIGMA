@@ -13,4 +13,5 @@ nav {
 .icons {
     display: flex;
     gap: 45px;
+    font-size: 15px;
 }
